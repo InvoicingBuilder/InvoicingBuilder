@@ -64,11 +64,14 @@ If you’re new or want to understand how things work:
 - [What is an invoice (beginner guide)](https://www.invoicingbuilder.com/guide/invoice-guide)  
 - [How to use the invoice builder](https://www.invoicingbuilder.com/guide/invoice-builder-guide)  
 - [Import Excel or CSV into invoice template](https://www.invoicingbuilder.com/guide/import-excel-or-csv-into-invoice-template)
-- [How to integrate Clockify](https://www.invoicingbuilder.com/guide/clockify-to-invoice)
-- [How to integrate Toggl Track](https://www.invoicingbuilder.com/guide/toggl-track-to-invoice)
-- [How to integrate Notion](https://www.invoicingbuilder.com/guide/notion-integration)
-- [How to integrate ClickUp](https://www.invoicingbuilder.com/guide/clickup-integration)
 - [Invoice generator API guide](https://www.invoicingbuilder.com/guide//invoice-generator-api)
+- [How to integrate Clockify](https://www.invoicingbuilder.com/integration/clockify-to-invoice)
+- [How to integrate Toggl Track](https://www.invoicingbuilder.com/integration/toggl-track-to-invoice)
+- [How to integrate Notion](https://www.invoicingbuilder.com/integration/notion-integration)
+- [How to integrate ClickUp](https://www.invoicingbuilder.com/integration/clickup-integration)
+- [How to Generate Invoices from Jira](https://www.invoicingbuilder.com/integration/jira-integration)
+- [How to Generate Invoices from Asana](https://www.invoicingbuilder.com/integration/asana-to-invoice)
+- [How to Generate Invoices from Harvest](https://www.invoicingbuilder.com/integration/harvest-time-tracking)
 
 ---
 
