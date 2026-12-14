@@ -36,9 +36,9 @@ It’s designed to handle real-world billing, not just basic demo invoices.
 
 ---
 
-## For Clockify and Asana users
+## For Clockify, Asana, and n8n users
 
-InvoicingBuilder is available through the [Clockify Marketplace](https://marketplace.cake.com/addons/1bdd9fc5-8d1d-4557-979f-8b885cb3b97b) and [Asana Marketplace](https://asana.com/apps/invoicing-builder). Connect either platform, import tracked time or project tasks, map the data to your invoice template, and generate professional invoices without repetitive manual entry.
+InvoicingBuilder is available through the [Clockify Marketplace](https://marketplace.cake.com/addons/1bdd9fc5-8d1d-4557-979f-8b885cb3b97b), [Asana Marketplace](https://asana.com/apps/invoicing-builder), and [n8n](https://n8n.io/integrations/invoicingbuilder/). Connect your preferred platform, import tracked time, project tasks, or workflow data, map the information to your invoice template, and generate professional invoices without repetitive manual entry.
 
 ---
 
